@@ -9,7 +9,7 @@ from telegram.ext import Application, CommandHandler, ContextTypes, MessageHandl
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("dastyare24")
 
-BOT_TOKEN = os.environ["BOT_TOKEN"]
+BOT_TOKEN = os.environ.get("BOT_TOKEN") or os.environ["TOKEN_BOT"]
 FISH_API_KEY = os.environ.get("FISH_API_KEY")
 FISH_VOICE_ID = os.environ.get("FISH_VOICE_ID")
 
